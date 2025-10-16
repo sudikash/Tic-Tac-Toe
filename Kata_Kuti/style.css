@@ -1,0 +1,116 @@
+* {
+    padding:0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    color: white;
+    transition: 0.2s ease-in-out;
+    user-select: none;
+}
+.align {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    background-color: #252a34;
+    text-align: center;
+    padding-top: 15vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.turn-container {
+    width: 170px;
+    height: 80px;
+    margin: auto;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+}
+#turn-for {
+    margin: 0;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    font-size: 1.5rem;
+}
+.turn-container .turn-box {
+    border: 3px solid #000;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+.turn-box :nth-child(even) {
+    border-right: none;
+}
+.bg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 85px;
+    height: 40px;
+    background-color: #ff2e63;
+    z-index: -1;
+}
+.main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    height: 250px;
+    width: 250px;
+    margin: 30px auto;
+    border: 2px solid black;
+}
+.box {
+    border: 2px solid black;
+    font-size: 2rem;
+    font-weight: 700;
+    background-color: #252a34;
+}
+.box:hover {
+    background-color: #ff2e63;
+}
+#play-again {
+    background-color: #ff2e63;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    margin-top: 2rem;
+}
+#play-again:hover {
+    transform: scale(1.1);
+    background-color: #08d9d6;
+    box-shadow: 0 0 8px #08d9d6;
+    color: #000;
+}
+.btncontainer {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+}
+#restart {
+    background-color: #ff2e63;
+    padding: 10px 30px;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    margin-top: 2rem;
+}
+#restart:hover {
+    transform: scale(1.1);
+    background-color: #08d9d6;
+    box-shadow: 0 0 8px #08d9d6;
+    color: #000;
+}
+.hide {
+    display: none;
+}
+.bg-color {
+    box-shadow: 0 0 8px #08d9d6;
+    background-color: #08d9d6;
+}

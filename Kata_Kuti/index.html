@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kata Kuti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="tic.png">
+</head>
+
+<body>
+    <div class="turn-container">
+        <h3 id="turn-for">Kata Kuti</h3>
+        <div class="turn-box align">X</div>
+        <div class="turn-box align">O</div>
+        <div class="bg"></div>
+    </div>
+    <div class="main">
+        <button class="box align">0</button>
+        <button class="box align">1</button>
+        <button class="box align">2</button>
+        <button class="box align">3</button>
+        <button class="box align">4</button>
+        <button class="box align">5</button>
+        <button class="box align">6</button>
+        <button class="box align">7</button>
+        <button class="box align">8</button>
+    </div>
+    <h2 id="results" class="hide">X wins</h2>
+    <footer class="btncontainer">
+        <button id="play-again" class="hide">Play Again</button>
+        <button id="restart">Restart</button>
+    </footer>
+    <script src="app.js"></script>
+    <script> 
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+                console.log('Service Worker registered:', registration);
+            })
+            .catch(error => {
+                console.error('Service Worker registration failed:', error);
+            });
+        });
+    }   
+    </script>
+</body>
+</html>
